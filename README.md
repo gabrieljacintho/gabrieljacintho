@@ -2,7 +2,7 @@
   <img src="assets/banner.png" alt="Gabriel Bertasso — Senior Unity & C# Developer" width="100%" />
 </p>
 
-<h2 align="center">Hi, I'm Gabriel Bertasso</h2>
+<h2 align="center">Hello, my name is Gabriel Bertasso! <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" width="28px"></h2>
 
 Senior **Unity & C# Developer** with **7+ years of experience** shipping **27+ commercial games and cross-platform apps** (Mobile, PC, Web) with **5M+ downloads**, **ID@Xbox** approval, and **4 self-published Steam releases**.
 
