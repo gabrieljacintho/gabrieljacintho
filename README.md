@@ -6,7 +6,7 @@
 
 Senior Unity & C# Developer with 7+ years of experience developing cross-platform games with Unity Engine and C#. Worked on 27+ commercial mobile, PC, and web games, published on platforms such as Google Play, App Store, Steam, CrazyGames, and itch.io.
 
-Strong background in systems architecture, performance optimization, UI engineering, multiplayer networking, and clean code, with a foundation in .NET, ASP.NET Core, SQL, HTML5/CSS3, Azure, Docker, Kubernetes, and GitHub Actions.
+Strong background in systems architecture, performance optimization, UI engineering, multiplayer networking, and clean code, with a foundation in .NET, ASP.NET Core, SQL, HTML5/CSS3, Azure, Docker, and Kubernetes.
 
 Experience working with publishers, leading projects as a founder, and collaborating in remote multidisciplinary teams on live games with 5M+ downloads.
 
