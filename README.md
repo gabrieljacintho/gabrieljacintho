@@ -10,7 +10,7 @@ Strong background in systems architecture, performance optimization, UI engineer
 
 Experience working with publishers, leading projects as a founder, and collaborating in remote multidisciplinary teams on live games with 5M+ downloads.
 
-Core Skills: Unity | C# | .NET | Systems Architecture | Multiplayer Networking | Performance Optimization | UI Toolkit | Git
+Core Skills: Unity | C# | .NET | Systems Architecture | Multiplayer Networking | Performance Optimization | Git
 
 Explore my work: <a href="https://gabrielbertasso.com/">gabrielbertasso.com</a>
 
